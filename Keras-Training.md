@@ -53,7 +53,7 @@ The application is done by:
 ```sh
 python evaluation/keras_evaluation.py config/<xxx>.yaml
 ```
-It's done...
+It's done...  
 :tada: Congratulations!!! :tada:
 
 
