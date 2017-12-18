@@ -6,7 +6,7 @@ Clone the repository!!!
 git clone https://github.com/CMSAachen3B/Machine-Learning.git
 ```
 Now you can start :tada:   
-One has to create his own specific `.yaml` for an individual analysis (MANDATORY!). This should be added in the `config/` directory. It specifies inputs, training variables, weights, paths, cuts and a lot more!!! The config file is the heart of all scripts and is required in the following steps. 
+One has to create his own specific `.yaml` config file for an individual analysis (MANDATORY!). This should be added in the `config/` directory. It specifies inputs, training variables, weights, paths, cuts and a lot more!!! The config file is the heart of all scripts and is required in the following steps. 
 
 ## First Step: Create a Trainingsset
 In this step the root files have to pass a skimming step, where the input files are merged into one (easy to handle) root file for each fold. The cuts for each class are applied and a custom branch is appended to each tree containing all necessary plotting (event) weights. The folds are splitted by even and uneven event numbers. In the end you will get two trainingssets (`fold 0` and `fold 1`) with your custom skimming. This is done by:
