@@ -45,8 +45,8 @@ For more detailed documentation and some exampled plots have a look at the corre
 
 ## Fifth/Last Step: Evaluation/Application
 This is the last step. If you finally achieved a converging training you want to evaluate the trained neural network on new/unknown data. Here it is important to change the hierarchy of the folds:  
-- Evaluate on fold 1 with training on fold 0
-- Evaluate on fold 0 with training on fold 1
+- Evaluate on fold 1 with training of fold 0
+- Evaluate on fold 0 with training of fold 1
   
 This will allow you to use all the data in the end for both training and evaluating!
 The application is done by:
