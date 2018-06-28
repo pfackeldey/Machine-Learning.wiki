@@ -4,7 +4,7 @@
 
 Clone or fork this repo:
 
-* `git clone git@github.com:CMSAachen3B/Machine-Learning.git`  
+* `git clone git@github.com:pfackeldey/Machine-Learning.git`  
 
 Setup of this framework is described [here](https://github.com/CMSAachen3B/Machine-Learning/blob/master/README.md#setup)
 
